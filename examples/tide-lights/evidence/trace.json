@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "build": "tide-lights-1.0.0",
+  "source": "model",
+  "steps": [
+    {
+      "t": 0,
+      "action": {
+        "type": "start"
+      },
+      "state": {
+        "ids": [],
+        "complete": false,
+        "pendingEffects": 0
+      }
+    },
+    {
+      "t": 100,
+      "action": {
+        "type": "tap",
+        "target": null
+      },
+      "state": {
+        "ids": [],
+        "complete": false,
+        "pendingEffects": 0
+      }
+    },
+    {
+      "t": 200,
+      "action": {
+        "type": "tap",
+        "target": "pearl"
+      },
+      "state": {
+        "ids": [
+          "pearl"
+        ],
+        "complete": false,
+        "pendingEffects": 1
+      }
+    },
+    {
+      "t": 300,
+      "action": {
+        "type": "tap",
+        "target": "pearl"
+      },
+      "state": {
+        "ids": [
+          "pearl"
+        ],
+        "complete": false,
+        "pendingEffects": 1
+      }
+    },
+    {
+      "t": 400,
+      "action": {
+        "type": "settle"
+      },
+      "state": {
+        "ids": [
+          "pearl"
+        ],
+        "complete": false,
+        "pendingEffects": 0
+      }
+    },
+    {
+      "t": 500,
+      "action": {
+        "type": "tap",
+        "target": "amber"
+      },
+      "state": {
+        "ids": [
+          "pearl",
+          "amber"
+        ],
+        "complete": false,
+        "pendingEffects": 1
+      }
+    },
+    {
+      "t": 600,
+      "action": {
+        "type": "tap",
+        "target": "jade"
+      },
+      "state": {
+        "ids": [
+          "pearl",
+          "amber",
+          "jade"
+        ],
+        "complete": true,
+        "pendingEffects": 2
+      }
+    },
+    {
+      "t": 700,
+      "action": {
+        "type": "restart"
+      },
+      "state": {
+        "ids": [],
+        "complete": false,
+        "pendingEffects": 0
+      }
+    }
+  ]
+}

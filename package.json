@@ -1,0 +1,35 @@
+{
+  "name": "game-quality-gate",
+  "version": "0.1.0",
+  "description": "Offline evidence gates for small AI-assisted tap games",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/gate.test.mjs",
+    "demo": "node scripts/check-project.mjs examples/tide-lights"
+  },
+  "bin": {
+    "game-quality-gate": "scripts/check-project.mjs"
+  },
+  "files": [
+    "SKILL.md",
+    "references/",
+    "templates/",
+    "scripts/check-project.mjs",
+    "scripts/run-case.mjs",
+    "scripts/browser-smoke.cjs",
+    "test/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agent-skills",
+    "game-development",
+    "playtesting",
+    "quality-assurance",
+    "mobile-web"
+  ]
+}

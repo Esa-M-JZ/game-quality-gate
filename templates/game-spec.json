@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build": "replace-with-actual-build",
+  "title": "Your sample",
+  "platform": {
+    "id": "tap-card",
+    "inputs": [
+      "tap"
+    ],
+    "offline": true
+  },
+  "entry": "index.html",
+  "assets": [
+    "app.js"
+  ],
+  "targets": [
+    "a",
+    "b"
+  ],
+  "trace": "evidence/trace.json"
+}

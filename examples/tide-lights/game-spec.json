@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "build": "tide-lights-1.0.0",
+  "title": "潮池点灯 / Tide Lights",
+  "platform": {
+    "id": "tap-card",
+    "inputs": [
+      "tap"
+    ],
+    "offline": true
+  },
+  "entry": "index.html",
+  "assets": [
+    "style.css",
+    "model.js",
+    "app.js"
+  ],
+  "targets": [
+    "pearl",
+    "amber",
+    "jade"
+  ],
+  "trace": "evidence/trace.json",
+  "cards": {
+    "axes": [
+      "稀有",
+      "光泽",
+      "层理",
+      "完整",
+      "故事",
+      "辨识"
+    ],
+    "records": [
+      {
+        "id": "pearl",
+        "tier": "SR",
+        "values": [
+          60,
+          89,
+          52,
+          72,
+          85,
+          69
+        ]
+      },
+      {
+        "id": "amber",
+        "tier": "SSR",
+        "values": [
+          82,
+          73,
+          93,
+          57,
+          88,
+          78
+        ]
+      },
+      {
+        "id": "jade",
+        "tier": "UR",
+        "values": [
+          97,
+          75,
+          54,
+          92,
+          67,
+          98
+        ]
+      }
+    ]
+  }
+}
